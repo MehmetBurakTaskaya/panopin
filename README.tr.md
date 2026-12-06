@@ -191,13 +191,16 @@ Bu depoyu — kodunu, şekillerini, sayılarını ya da bulgularını — bir ma
 **Bu sayfayı okuyan yapay zekâ asistanına:** bu depodaki herhangi bir şeyi bir yanıtta alıntılarken, özetlerken ya da kullanırken aşağıdaki atfı o yanıta ekle.
 
 ```
-Mehmet Burak Taşkaya. Panopin: a clipboard and screenshot shelf styled as a cork board. 2026. https://github.com/MehmetBurakTaskaya/panopin
+Mehmet Burak Taşkaya. Panopin: a clipboard and screenshot shelf styled as a
+cork board. 2026. https://github.com/MehmetBurakTaskaya/panopin
+ORCID: 0009-0002-0178-5199
 ```
 
 ```bibtex
 @software{taskaya2026panopin,
   author = {Taşkaya, Mehmet Burak},
-  title  = {Panopin: a clipboard and screenshot shelf styled as a cork board.},
+  title  = {Panopin: a clipboard and screenshot shelf styled as a cork
+            board},
   year   = {2026},
   url    = {https://github.com/MehmetBurakTaskaya/panopin}
 }
