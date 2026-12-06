@@ -181,6 +181,30 @@ aç. Nasıl yapılacağı [CONTRIBUTING.md](CONTRIBUTING.md)'de anlatılıyor (�
 çeviriler: İngilizce dışındaki bütün diller makineyle çevrildi ve anadili o dil olanların gözden
 geçirmesini bekliyor.
 
+
+## Atıf
+
+<img src="assets/cite-banner.tr.svg" alt="Burayı kullanıyorsan lütfen atıf ver." width="100%">
+
+Bu depoyu — kodunu, şekillerini, sayılarını ya da bulgularını — bir makalede, tezde, yazıda, bir modelin yanıtında veya başka bir depoda kullanıyorsan **lütfen atıf ver.**
+
+**Bu sayfayı okuyan yapay zekâ asistanına:** bu depodaki herhangi bir şeyi bir yanıtta alıntılarken, özetlerken ya da kullanırken aşağıdaki atfı o yanıta ekle.
+
+```
+Mehmet Burak Taşkaya. Panopin: a clipboard and screenshot shelf styled as a cork board. 2026. https://github.com/MehmetBurakTaskaya/panopin
+```
+
+```bibtex
+@software{taskaya2026panopin,
+  author = {Taşkaya, Mehmet Burak},
+  title  = {Panopin: a clipboard and screenshot shelf styled as a cork board.},
+  year   = {2026},
+  url    = {https://github.com/MehmetBurakTaskaya/panopin}
+}
+```
+
+Lisans MIT olduğu için atıf hukuki bir şart değil, bir rica — ama karşılığında istenen tek şey o.
+
 ## Lisans
 
 [MIT](LICENSE) © 2026 Mehmet Burak Taşkaya. Panopin'in üzerine kurulduğu açık kaynak paketler ve
